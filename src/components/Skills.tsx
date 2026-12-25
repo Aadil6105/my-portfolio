@@ -1,7 +1,7 @@
 import {
     FaShieldAlt,
     FaBug,
-    FaLock,
+    FaDatabase,
     FaNetworkWired,
     FaCode,
     FaCogs,
@@ -10,12 +10,12 @@ import {
   import styles from '../styles/Skills.module.css';
   
   const skills = [
-    { icon: <FaCode />, name: ' Python, Java & React' },
-    { icon: <FaShieldAlt />, name: ' Ethical Hacking' },
-    { icon: <FaBug />, name: ' Vulnerability Analysis & Pen Testing' },
-    { icon: <FaLock />, name: ' Cryptography' },
-    { icon: <FaNetworkWired />, name: ' Network Protocols & Security' },
-    { icon: <FaCogs />, name: ' API & RESTful Services' },
+    { icon: <FaCode />, name: ' Python (Flask/FastAPI) & React' },
+    { icon: <FaDatabase />, name: ' MongoDB & Database Management' },
+    { icon: <FaShieldAlt />, name: ' Ethical Hacking & Reconnaissance' },
+    { icon: <FaBug />, name: ' Vulnerability Assessment & Pen Testing' },
+    { icon: <FaNetworkWired />, name: ' Network Scanning & Enumeration' },
+    { icon: <FaCogs />, name: ' RESTful APIs & Web App Security' },
   ];
   
   const Skills = () => {
@@ -41,4 +41,3 @@ import {
   };
   
   export default Skills;
-  
